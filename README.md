@@ -3,9 +3,9 @@
 > It has not been extensively reviewed for security, reliability, or fitness for any purpose.
 > Use at your own risk.
 
-**Reflect** is a hardware AI Assistant that was built during a OpenAI hackathon.
+**Reflect** is a hardware AI Assistant that was built during an OpenAI hackathon.
 Currently it is built to target espressif devices, but we hope to expand
-its capabilites if users find it useful. The following were some of the
+its capabilities if users find it useful. The following were some of the
 ideas/inspirations during the project.
 
 [video](https://www.youtube.com/watch?v=G5OUnpPAyCg) demonstration of the device.
@@ -86,7 +86,7 @@ The device creates a WiFi Access Point named `reflect`. Join this network and th
 open http://192.168.4.1 to start a session.
 
 If you connected successfully you will see two audio elements on the page. One for Realtime API audio
-and one for audio from the device. You can unmute these audio elements to for debugging.
+and one for audio from the device. You can unmute these audio elements for debugging.
 
 ### Video
 <video src="https://github.com/user-attachments/assets/6c7cf263-d1cd-46f0-9ecf-e04756b63cda" autoplay loop muted> </video>
